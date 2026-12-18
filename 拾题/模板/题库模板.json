@@ -1,0 +1,51 @@
+{
+  "name": "我的题库",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "在这里填写题干",
+      "options": [
+        "选项一",
+        "选项二",
+        "选项三",
+        "选项四"
+      ],
+      "answer": "A",
+      "explanation": "在这里填写解析（可选）",
+      "tags": [
+        "章节一",
+        "重点"
+      ]
+    },
+    {
+      "type": "multiple",
+      "stem": "在这里填写题干",
+      "options": [
+        "选项一",
+        "选项二",
+        "选项三",
+        "选项四"
+      ],
+      "answer": [
+        "A",
+        "C"
+      ],
+      "explanation": "在这里填写解析（可选）"
+    },
+    {
+      "type": "truefalse",
+      "stem": "在这里填写题干",
+      "answer": "对",
+      "explanation": ""
+    },
+    {
+      "type": "fill",
+      "stem": "在这里填写题干（空格处用 ____ 表示）",
+      "answer": [
+        "答案",
+        "可接受的另一种写法"
+      ],
+      "explanation": ""
+    }
+  ]
+}
